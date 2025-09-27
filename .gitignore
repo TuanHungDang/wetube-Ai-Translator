@@ -1,0 +1,27 @@
+# Bỏ qua các thư mục build và phụ thuộc
+node_modules/
+dist/
+build/
+tmp/
+.next/
+out/
+coverage/
+
+# Bỏ qua các file môi trường
+.env
+.env.*
+!.env.example   # nếu bạn muốn giữ file mẫu
+
+# Bỏ qua các file cấu hình riêng/nhạy cảm
+serviceAccountKey.json
+firebase-key.json
+
+# Bỏ qua các file log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Bỏ qua file hệ điều hành
+.DS_Store
+Thumbs.db
